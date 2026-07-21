@@ -6,8 +6,6 @@
 
 - 🔭 I’m currently working on **my 100Hour project**
 
-- 🌱 I’m currently learning **Typescript**
-
 - 💬 Ask me about **Javascript,Node, React**
 
 <h3 align="left">Connect with me:</h3>
