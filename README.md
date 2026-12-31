@@ -1,22 +1,41 @@
-<h1 align="center">Hi 👋, I'm Demba SOumare</h1>
-<h3 align="center">A passionate Full Stack Software Developer from Canada</h3>
+<div align="center">
 
+# Demba Soumare
 
-<img src="https://user-images.githubusercontent.com/115187902/230700872-d5f44b85-56c7-4e27-80a4-6e2db901e60c.gif"/>
+**Full-stack developer in Canada — building mobile apps, web products, and tools for traders.**
 
-- 🔭 I’m currently working on **my 100Hour project**
+[Portfolio](https://dembaiscodingg.github.io) · [Work with me](https://dembaiscodingg.github.io/#contact) · [Email](mailto:dembawrld30@gmail.com) · [LinkedIn](https://linkedin.com/in/demba-soumare) · [X](https://twitter.com/dembaiguess)
 
-- 💬 Ask me about **Javascript,Node, React**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@dembaiguess" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@dembaiguess" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/demba-soumare" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="demba-soumare" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+### Selected Work
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dembaiscodingg&show_icons=true&locale=en&layout=compact" alt="dembaiscodingg" /></p>
+| Project | What it is | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **HAPPYN** | Bilingual (FR/EN) event discovery, rotating-HMAC single-use QR ticketing, and door scanning for Ottawa-Gatineau. | `Flutter` `Dart` `Supabase` `Stripe` | [happynevents.com](https://happynevents.com) · [Case study](https://dembaiscodingg.github.io/project.html?id=happyn) |
+| **ConfluenceIQ** | Multi-timeframe volume profile analyzer, auction-regime classifier, and rule-based trade planner for futures traders. | `Python` `pandas` `NumPy` | [GitHub](https://github.com/DembaIsCodingg/confluence-iq) · [Case study](https://dembaiscodingg.github.io/project.html?id=confluence-iq) |
+| **Gold Cloth** | Public AMT × Volume Profile trading archive with interactive SVG equity curve, edge attribution, and 100+ chart lightbox. | `JavaScript` `SVG` `GitHub Pages` | [Live site](https://dembaiscodingg.github.io/DAY-TRADING-/) · [Case study](https://dembaiscodingg.github.io/project.html?id=gold-cloth) |
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dembaiscodingg&show_icons=true&locale=en" alt="dembaiscodingg" /></p>
+---
+
+### Stack
+
+- **Mobile & Frontend:** Flutter, Dart, React, TypeScript, JavaScript, HTML/CSS
+- **Backend & Data:** Node.js, Express, Python, pandas, Supabase, PostgreSQL, MongoDB, Stripe
+
+---
+
+### GitHub
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DembaIsCodingg&show_icons=true&theme=transparent&hide_border=true&title_color=ededed&text_color=8a8a8a&icon_color=ededed&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DembaIsCodingg&layout=compact&theme=transparent&hide_border=true&title_color=ededed&text_color=8a8a8a&langs_count=6" alt="Top languages" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Have a product idea, an app to build, or a site to ship? <a href="https://dembaiscodingg.github.io/#contact"><b>Work with me →</b></a></sub>
+</div>
