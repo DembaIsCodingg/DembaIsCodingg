@@ -15,6 +15,7 @@
 | Project | What it is | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **HAPPYN** | Bilingual (FR/EN) event discovery, rotating-HMAC single-use QR ticketing, and door scanning for Ottawa-Gatineau. | `Flutter` `Dart` `Supabase` `Stripe` | [happynevents.com](https://happynevents.com) · [Case study](https://dembaiscodingg.github.io/project.html?id=happyn) |
+| **G1Ace** | Interactive Ontario MTO G1 study & mock exam app with 32 vector SVG road signs, 3D flashcards, and 40-Q DriveTest simulator. | `React` `TypeScript` `Tailwind` `Vitest` | [g1ace.vercel.app](https://g1ace.vercel.app) · [Repo](https://github.com/DembaIsCodingg/g1ace) · [Case study](https://dembaiscodingg.github.io/project.html?id=g1ace) |
 | **ConfluenceIQ** | Multi-timeframe volume profile analyzer, auction-regime classifier, and rule-based trade planner for futures traders. | `Python` `pandas` `NumPy` | [GitHub](https://github.com/DembaIsCodingg/confluence-iq) · [Case study](https://dembaiscodingg.github.io/project.html?id=confluence-iq) |
 | **Gold Cloth** | Public AMT × Volume Profile trading archive with interactive SVG equity curve, edge attribution, and 100+ chart lightbox. | `JavaScript` `SVG` `GitHub Pages` | [Live site](https://dembaiscodingg.github.io/DAY-TRADING-/) · [Case study](https://dembaiscodingg.github.io/project.html?id=gold-cloth) |
 
@@ -22,8 +23,8 @@
 
 ### Stack
 
-- **Mobile & Frontend:** Flutter, Dart, React, TypeScript, JavaScript, HTML/CSS
-- **Backend & Data:** Node.js, Express, Python, pandas, Supabase, PostgreSQL, MongoDB, Stripe
+- **Mobile & Frontend:** Flutter, Dart, React, TypeScript, JavaScript, Tailwind CSS, Vite, HTML/CSS
+- **Backend, Data & Testing:** Node.js, Express, Python, pandas, Supabase, PostgreSQL, MongoDB, Stripe, Vitest
 
 ---
 
